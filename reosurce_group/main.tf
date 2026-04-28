@@ -3,6 +3,10 @@ resource "azurerm_resource_group" "rg-0111" {
   location = "West Europe"
 }
 
+resource "azurerm_resource_group" "rg-my" {
+  name     = "rgs-voc"
+  location = "East India"
+}
 resource "azurerm_resource_group" "rg-001111" {
   name = "my-resource"
   location = "West US"
